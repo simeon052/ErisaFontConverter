@@ -15,6 +15,9 @@ packages/
 *.fnt
 *.FNT
 
+# Generated font header files
+*.h
+
 # OS
 .DS_Store
 Thumbs.db
